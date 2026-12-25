@@ -1,10 +1,8 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:2563EB,100:06B6D4&height=220&section=header&text=Rohit%20Sunil%20Salunkhe&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Big%20Data%20Analytics%20%7C%20Data%20Engineering%20%7C%20ML&descSize=16&descAlignY=60" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:2563EB,100:06B6D4&height=220&section=header&text=Rohit%20Sunil%20Salunkhe&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Big%20Data%20Analytics%20%7C%20Data%20Engineering%20%7C%20ML&descSize=16&descAlignY=60" alt="Rohit Sunil Salunkhe" />
 
-<a href="https://github.com/Rohit3316">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=06B6D4&center=true&vCenter=true&width=650&lines=Big+Data+Analytics+Student;Aspiring+Data+Engineer;Machine+Learning+Enthusiast;Building+Real-Time+Data+Pipelines;Turning+Raw+Data+Into+Intelligence" alt="Typing introduction" />
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=06B6D4&center=true&vCenter=true&width=650&lines=Big+Data+Analytics+Student;Aspiring+Data+Engineer;Machine+Learning+Enthusiast;Building+Real-Time+Data+Pipelines;Turning+Raw+Data+Into+Intelligence" alt="Animated introduction" />
 
 <br/>
 
@@ -18,21 +16,53 @@
 
 ## 👨‍💻 About Me
 
-I am a **Post Graduate Certificate in Big Data Analytics (PGCP-BDA)**
-student at **C-DAC Mumbai, Kharghar**, with a B.Tech background.
+I am a **Big Data Analytics student at C-DAC Mumbai (Kharghar)** with a B.Tech background and professional software development experience at **Grdtech Solutions**.
 
-My interests lie at the intersection of **Data Engineering,
-Machine Learning, Distributed Systems and Real-Time Analytics**.
+My interests lie at the intersection of data engineering, machine learning, distributed systems and real-time analytics. I enjoy building end-to-end solutions that transform raw data into actionable business insights.
 
-I enjoy building end-to-end data solutions that transform raw,
-high-volume data into actionable business insights.
+- 🎓 **Education:** CDAC PGCP-BDA | September 2026 Batch
+- 💼 **Experience:** Software development at Grdtech Solutions
+- 🐍 **Programming:** Python, SQL, Java and R
+- ⚡ **Data Engineering:** Kafka, Spark, Hadoop and ETL pipelines
+- 📊 **Analytics:** EDA, statistics, visualization and machine learning
+- ☁️ **Infrastructure:** Linux, Docker and cloud computing
+- 🎯 **Career Focus:** Data Engineering and Data Science
 
-- 🎓 CDAC PGCP-BDA | September 2026 Batch
-- 🐍 Strong foundation in Python, SQL and DBMS
-- ⚡ Building real-time streaming and batch data pipelines
-- 📊 Exploring statistics, machine learning and data visualization
-- ☁️ Learning Linux, Cloud Computing and distributed technologies
-- 🎯 Seeking Data Engineering and Data Science opportunities
+---
+
+## 💼 Professional Experience
+
+### Grdtech Solutions
+
+![Software Development](https://img.shields.io/badge/Software%20Development-2563EB?style=for-the-badge&logo=code&logoColor=white)
+![Industry Experience](https://img.shields.io/badge/Industry%20Experience-06B6D4?style=for-the-badge)
+
+**Software Development — Employee**
+
+- Contributed to software projects involving IoT, edge computing and cloud platforms.
+- Worked on Aether Edge Sentinel, Aether Cloud Sentinel and Smart OMS.
+- Gained experience with enterprise application development and integration.
+- Collaborated on software development using Git and GitHub.
+
+**Software Development Intern — 3 Months**
+
+- Contributed to the development of a security library.
+- Gained practical experience with industry software development workflows.
+- Transitioned from internship to employment at the company.
+
+<details>
+<summary><b>🚀 Explore Industry Projects</b></summary>
+<br>
+
+| Project | Domain |
+|---|---|
+| [Aether Edge Sentinel](https://github.com/Grd-Tech-Solutions/aether-edge-sentinel) | Edge Computing & IoT |
+| [Aether Cloud Sentinel](https://github.com/Grd-Tech-Solutions/aether-cloud-sentinel) | Cloud & IoT |
+| [Smart OMS](https://github.com/Grd-Tech-Solutions/Smart-OMS-Zumrut) | Order Management |
+
+*Some repositories may require organization access.*
+
+</details>
 
 ---
 
@@ -41,7 +71,7 @@ high-volume data into actionable business insights.
 ### Programming Languages
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,java,r,bash,html,css" />
+  <img src="https://skillicons.dev/icons?i=python,java,r,bash,html,css" alt="Programming languages" />
 </p>
 
 ### Big Data & Data Engineering
@@ -81,7 +111,99 @@ high-volume data into actionable business insights.
 
 ---
 
-## ⚙️ My Data Engineering Architecture
+## 🚀 Featured Projects
+
+### 1. StreamPulse-AI
+
+**Real-Time Streaming Analytics & ML Platform**
+
+An end-to-end streaming platform designed to process video engagement and playback telemetry.
+
+- Python-based synthetic event generation
+- Kafka producers, consumers and multi-partition topics
+- Real-time heartbeat and engagement event ingestion
+- Streaming ETL and batch processing
+- Bronze-to-Gold data architecture
+- Redis caching and Parquet storage
+- Machine learning and live dashboard integration
+
+`Python` `Kafka` `Spark` `Redis` `Docker` `ML`
+
+[Explore Repository](https://github.com/Rohit3316/StreamPulse-AI)
+
+### 2. Bank Exploratory Data Analysis
+
+**Banking Data Analytics**
+
+Exploratory analysis of banking data to uncover patterns, distributions and business insights.
+
+- Data cleaning and preprocessing
+- Univariate and multivariate analysis
+- Statistical summaries and visualization
+- Business-oriented interpretation
+
+`Python` `Pandas` `NumPy` `Seaborn` `EDA`
+
+[Explore Repository](https://github.com/Rohit3316/eda-bank)
+
+### 3. E-commerce Data Quality
+
+**Data Validation & Analytics**
+
+A project focused on evaluating and improving the quality of e-commerce datasets for reliable downstream analysis.
+
+`Data Quality` `Python` `Analytics`
+
+[Explore Repository](https://github.com/Rohit3316/ecommerce-data-quality-project)
+
+### 4. Airline Analysis
+
+**Exploratory Data Analytics**
+
+An analysis of airline data to identify operational patterns and trends.
+
+`Python` `Pandas` `Data Visualization`
+
+[Explore Repository](https://github.com/Rohit3316/Airline-analysis-)
+
+### 5. FreshAlert
+
+**Food Expiry Management System**
+
+A full-stack inventory management application that tracks food expiry dates and helps reduce food waste.
+
+- Inventory CRUD operations
+- Expiry status classification
+- Supplier management
+- Dashboard and search
+- Flask and MySQL integration
+
+`Python` `Flask` `MySQL` `HTML` `CSS`
+
+[Explore Repository](https://github.com/Rohit3316/FreshAlert-Food-Expiry-Management-System)
+
+<details>
+<summary><b>💡 Capstone Concept — MuleGuard 360</b></summary>
+<br>
+
+**Financial Crime & Mule Account Intelligence**
+
+A proposed banking analytics platform for identifying suspicious transaction patterns and potential mule accounts.
+
+- Synthetic banking transaction generation
+- Kafka-based transaction ingestion
+- Spark feature engineering
+- Anomaly detection and risk scoring
+- Financial crime investigation dashboard
+- Data lake and analytical storage
+
+`Python` `Kafka` `Spark` `SQL` `Machine Learning`
+
+</details>
+
+---
+
+## ⚙️ Data Engineering Architecture
 
 ```mermaid
 flowchart LR
@@ -105,60 +227,6 @@ flowchart LR
     class E,F storage
     class G,H,I output
 ```
-
----
-
-## 🚀 Featured Projects
-
-### 1. StreamPulse-AI
-
-**Real-Time Streaming Analytics & ML Platform**
-
-An end-to-end streaming data platform designed to process
-high-volume video engagement and playback telemetry.
-
-- Python-based synthetic event generation
-- Apache Kafka with multiple partitions
-- Real-time heartbeat and engagement event ingestion
-- Streaming ETL and batch processing
-- Bronze-to-Gold data architecture
-- Redis caching and Parquet storage
-- Machine learning and live dashboard integration
-
-`Python` `Kafka` `Spark` `Redis` `Docker` `ML`
-
-[Explore Repository](https://github.com/Rohit3316/StreamPulse-AI)
-
-### 2. MuleGuard 360 — Capstone Concept
-
-**Financial Crime & Mule Account Intelligence**
-
-A proposed banking analytics platform for identifying
-suspicious transaction patterns and potential mule accounts.
-
-- Synthetic banking transaction generation
-- Kafka-based transaction ingestion
-- Spark feature engineering
-- Anomaly detection and risk scoring
-- Financial crime investigation dashboard
-- Data lake and analytical storage
-
-`Python` `Kafka` `Spark` `SQL` `Machine Learning`
-
-### 3. FreshAlert
-
-**Food Expiry Management System**
-
-A full-stack inventory management application that
-tracks food expiry dates and helps reduce food waste.
-
-- Inventory CRUD operations
-- Expiry status classification
-- Supplier management
-- Dashboard and search
-- Flask and MySQL integration
-
-`Python` `Flask` `MySQL` `HTML` `CSS`
 
 ---
 
@@ -219,11 +287,11 @@ tracks food expiry dates and helps reduce food waste.
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Rohit3316&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Rohit3316&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub statistics" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rohit3316&layout=compact&theme=tokyonight&hide_border=true" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rohit3316&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
 
-<img width="85%" src="https://streak-stats.demolab.com?user=Rohit3316&theme=tokyonight&hide_border=true" />
+<img width="85%" src="https://streak-stats.demolab.com?user=Rohit3316&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 
 </div>
 
@@ -233,7 +301,13 @@ tracks food expiry dates and helps reduce food waste.
 
 <div align="center">
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Rohit3316&theme=tokyo-night&hide_border=true" />
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Rohit3316&theme=tokyo-night&hide_border=true" alt="Contribution activity graph" />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rohit3316/Rohit3316/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Rohit3316/Rohit3316/output/github-contribution-grid-snake.svg" />
+  <img alt="Animated contribution snake" src="https://raw.githubusercontent.com/Rohit3316/Rohit3316/output/github-contribution-grid-snake.svg" />
+</picture>
 
 </div>
 
@@ -254,10 +328,11 @@ tracks food expiry dates and helps reduce food waste.
 
 ---
 
-## 🏆 Certifications
+## 🏆 Education & Certifications
 
-- The Complete Python Bootcamp From Zero to Hero in Python
-- CDAC PGCP-BDA — Currently Pursuing
+- **C-DAC Mumbai, Kharghar** — PGCP in Big Data Analytics, currently pursuing
+- **The Complete Python Bootcamp From Zero to Hero in Python** — Jose Portilla / Pierian Training, December 2026
+- **B.Tech** — Completed
 
 ---
 
@@ -276,6 +351,7 @@ class DataEngineer:
     def mission(self):
         return "Transform raw data into actionable intelligence"
 
+
 me = DataEngineer()
 print(me.mission())
 ```
@@ -287,15 +363,15 @@ print(me.mission())
 <div align="center">
 
 <a href="https://github.com/Rohit3316">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </a>
 
-<a href="linkedin.com/in/rohit-salunkhe-8a91042b0">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+<a href="https://www.linkedin.com/in/rohit-salunkhe-8a91042b0">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
 
 <a href="mailto:rohitsalunkhe3316@gmail.com">
-  <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
 </a>
 
 <br/><br/>
@@ -304,6 +380,6 @@ print(me.mission())
 
 `Data Engineering` · `Big Data` · `Data Science` · `ML`
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:2563EB,100:06B6D4&height=100&section=footer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:2563EB,100:06B6D4&height=100&section=footer" alt="Footer" />
 
 </div>
