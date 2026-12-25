@@ -213,9 +213,6 @@ tracks food expiry dates and helps reduce food waste.
 
 </details>
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Rohit3316/Rohit3316/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake"/>
-</p>
 ---
 
 ## 📊 GitHub Analytics
